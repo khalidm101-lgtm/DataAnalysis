@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A" />
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#111C33" stroke="#1E293B" stroke-width="4" />
+  <!-- Ledger Spine / Book Accent -->
+  <rect x="112" y="108" width="288" height="296" rx="28" fill="#0F766E" />
+  <rect x="148" y="108" width="252" height="296" rx="24" fill="#F8FAFC" />
+  <!-- Ledger Lines / Columns -->
+  <rect x="180" y="160" width="112" height="20" rx="10" fill="#0F172A" />
+  <rect x="316" y="160" width="52" height="20" rx="10" fill="#0F766E" />
+  <rect x="180" y="212" width="96" height="16" rx="8" fill="#94A3B8" />
+  <rect x="304" y="212" width="64" height="16" rx="8" fill="#0D9488" />
+  <rect x="180" y="256" width="108" height="16" rx="8" fill="#94A3B8" />
+  <rect x="304" y="256" width="64" height="16" rx="8" fill="#0F172A" />
+  <rect x="180" y="300" width="84" height="16" rx="8" fill="#94A3B8" />
+  <rect x="304" y="300" width="64" height="16" rx="8" fill="#0D9488" />
+  <!-- Gold Accent Bar -->
+  <rect x="180" y="344" width="188" height="18" rx="9" fill="#0F766E" />
+</svg>

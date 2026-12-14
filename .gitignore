@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.meridian-auth-store.json
+.meridian-car-auth-store.json
+.meridian-car-business-seed.db
+.meridian-car-business-seed.meta.json
+.meridian-car-extracts.json
+.meridian-session-secret
+

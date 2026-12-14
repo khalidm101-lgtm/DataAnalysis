@@ -1,0 +1,22 @@
+Meridian Ledger - Clean Copy Guide (For a New Dataset)
+====================================================
+
+This archive is an independent copy of Meridian Ledger configured to start
+with a clean, blank database so you can use it for a completely different
+set of data without affecting your original Meridian Ledger.
+
+Option A — Open as a Separate App in Google AI Studio (via GitHub):
+  1. Unzip this archive and upload/push its files to a new GitHub repository.
+  2. Import that GitHub repository into Google AI Studio as a new app.
+  3. Open the new app, set its password on first launch, and start adding
+     entries, importing CSV files, or linking a separate Google Drive file.
+
+Option B — Run Locally on Windows / Mac / Linux:
+  1. Install Node.js (LTS 20+ or 22+).
+  2. Unzip this archive into a new folder, open a terminal inside it, and run:
+       npm install
+       npm run dev
+  3. Open http://localhost:3000 in your browser.
+
+Security Note: Your original data (.db), passwords, and private secrets (.env)
+are intentionally excluded from this copy.

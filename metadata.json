@@ -1,0 +1,8 @@
+{
+  "name": "Remix Meridian Ledger",
+  "description": "Multi-currency personal and investment SQLite ledger powered by sql.js with two-way PKR/USD conversion, inline editing, and interactive cash-flow analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

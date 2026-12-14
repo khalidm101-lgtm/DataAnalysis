@@ -1,0 +1,438 @@
+RecNo,TransDate,PayeeName,CategoryName,Currency,Amount,AmountInDollar,Note1,Note2
+397,2026-11-27,Zaheer,Zakat,Rs,5000.00,0.00,Medicine,
+387,2026-11-25,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,18.00,Loan Returned,1
+388,2026-11-10,Rice Investment,Income,Rs,300000.00,0.00,,
+389,2026-11-05,Rent - Bharia Apt,Rent,Rs,29260.00,0.00,,
+394,2026-11-04,Alto/VXR 3 - BVH-869,Car - Maintenance,Rs,5000.00,0.00,Battery,
+392,2026-10-26,Zaheer,Charity,Rs,5000.00,0.00,medicnes,
+393,2026-10-22,Unassigned (#0),Expense,Rs,5000.00,0.00,"Battery, Car Maintenance",BRV 286
+402,2026-10-13,Honda BRV - DBB-429,Income,Rs,15000.00,0.00,One day off,
+401,2026-10-13,Toyota Yaris - BUY-651,Income,Rs,17500.00,0.00,,
+400,2026-10-13,Car-Toyota Yaris - ATG-625,Income,Rs,12000.00,0.00,,
+399,2026-10-13,Alto - 2 - Cars - Income,Income,Rs,17142.00,0.00,,
+398,2026-10-13,Alto - 2 - Cars - Income,Income,Rs,20000.00,0.00,,
+396,2026-10-11,Honda BRV - DBB-429,Car - Maintenance,Rs,7900.00,0.00,,
+395,2026-10-10,Alto/VXR 1 - BND-263,Car - Maintenance,Rs,5800.00,0.00,Front Disc,
+390,2026-10-10,Rent - Bharia Apt,Rent,Rs,29260.00,0.00,,
+403,2026-10-08,Mateen Expenses,Child Support,Rs,20000.00,0.00,,
+408,2026-10-03,Honda BRV - DBB-429,Income,Rs,17500.00,0.00,,
+407,2026-10-03,Toyota Yaris - BUY-651,Income,Rs,17500.00,0.00,,
+406,2026-10-03,Car-Toyota Yaris - ATG-625,Income,Rs,17500.00,0.00,,
+405,2026-10-03,Alto - 1 - Cars - Income,Income,Rs,7142.00,0.00,2 days off,
+404,2026-10-03,Alto - 3 - Cars - Income,Income,Rs,30000.00,0.00,,
+416,2026-09-25,Honda BRV - DBB-429,Income,Rs,15000.00,0.00,one day off,
+415,2026-09-25,Toyota Yaris - BUY-651,Income,Rs,15000.00,0.00,one day off,
+414,2026-09-25,Car-Toyota Yaris - ATG-625,Income,Rs,12500.00,0.00,2 days off,
+413,2026-09-25,Alto - 1 - Cars - Income,Income,Rs,8571.00,0.00,,
+412,2026-09-25,Alto - 3 - Cars - Income,Income,Rs,30000.00,0.00,,
+411,2026-09-24,Alto/VXR 3 - BVH-869,Car - Maintenance,Rs,34300.00,0.00,"Spring Assmbly, Front Disc, Goodee",
+410,2026-09-24,Unassigned (#0),Car - Tyres,Rs,44000.00,0.00,,
+409,2026-09-21,Honda BRV - DBB-429,Car - Maintenance,Rs,0.00,0.00,"Front Disc set, Axel Bolt, Spring",
+420,2026-09-18,Honda BRV - DBB-429,Income,Rs,18200.00,0.00,,
+419,2026-09-18,Car-Toyota Yaris - ATG-625,Income,Rs,10000.00,0.00,3 days off,
+418,2026-09-18,Toyota Yaris - BUY-651,Income,Rs,17500.00,0.00,,
+417,2026-09-18,Alto - 4 - Cars - Income,Income,Rs,40000.00,0.00,,
+423,2026-09-11,Honda BRV - DBB-429,Income,Rs,14000.00,0.00,2 days off,
+422,2026-09-11,Car-Toyota Yaris Comission,Income,Rs,35000.00,0.00,,
+421,2026-09-11,Alto - 4 - Cars - Income,Income,Rs,40000.00,0.00,,
+391,2026-09-06,Rent - Bharia Apt,Rent,Rs,30000.00,0.00,,
+427,2026-09-04,Honda BRV - DBB-429,Income,Rs,16800.00,0.00,,
+426,2026-09-04,Car-Toyota Yaris Comission,Income,Rs,35000.00,0.00,,
+425,2026-09-04,Alto - 1 - Cars - Income,Income,Rs,8572.00,0.00,1 day off,
+424,2026-09-04,Alto - 3 - Cars - Income,Income,Rs,30000.00,0.00,,
+429,2026-09-03,Honda BRV - DBB-429,Car - Maintenance,Rs,33800.00,0.00,,
+428,2026-09-03,Alto/VXR 3 - BVH-869,Car - Maintenance,Rs,9640.00,0.00,,
+433,2026-08-28,Honda BRV - DBB-429,Income,Rs,18200.00,0.00,,
+432,2026-08-28,Toyota Yaris - BUY-651,Income,Rs,17500.00,0.00,,
+431,2026-08-28,Car-Toyota Yaris - ATG-625,Income,Rs,12500.00,0.00,2 days off,
+430,2026-08-28,Alto - 4 - Cars - Income,Income,Rs,40000.00,0.00,,
+436,2026-08-21,Honda BRV - DBB-429,Income,Rs,18200.00,0.00,,
+435,2026-08-21,Car-Toyota Yaris Comission,Income,Rs,35000.00,0.00,,
+434,2026-08-21,Alto - 4 - Cars - Income,Income,Rs,40000.00,0.00,,
+437,2026-08-15,Unassigned (#0),Car - Tyres,Rs,52000.00,0.00,,
+386,2026-07-25,Bharia Enclave House,Investment,Rs,0.00,0.00,,0
+385,2026-07-09,Bharia Enclave House,Charity,Rs,25000.00,89.90,,5
+384,2026-07-07,Rent - Bharia Apt,Rent,Rs,0.00,0.00,,1
+383,2026-07-05,Zakat - Farooq Masjid,Zakat,Rs,11000.00,39.60,,1
+382,2026-07-05,Farooq Masjid,Loan Given,Rs,100000.00,359.70,,1
+381,2026-07-04,UBL Savings Profit Tax,Tax,Rs,7600.00,27.30,20.00%,1
+380,2026-07-04,UBL Savings Profit,Income,Rs,37999.00,136.70,10.13%,1
+379,2026-07-02,Masjid Aslam Market,Charity,Rs,0.00,0.00,,0
+378,2026-07-01,Masjid Aslam Market,Charity,Rs,0.00,0.00,,0
+377,2026-06-30,Asif Advocate,Case Mateen,Rs,5000.00,18.00,,1
+376,2026-06-30,Mateen Expenses,Child Support,Rs,20000.00,71.90,,1
+375,2026-06-29,Restaurant Profit,Income,Rs,13500.00,48.40,,1
+374,2026-06-28,Bharia Enclave House,Investment,Rs,3000000.00,10752.70,,1
+373,2026-06-27,Cars - Income ,Income,Rs,94600.00,339.10,,1
+372,2026-06-19,Cars - Income ,Income,Rs,40200.00,144.10,,1
+371,2026-06-18,National Savings Profit,Income,Rs,87000.00,311.80,13.92%,1
+370,2026-06-17,Rice Investment,Income,Rs,300000.00,1075.30,10.91%,1
+369,2026-06-16,Farooq Masjid,Loan Given,Rs,50000.00,179.20,,1
+368,2026-06-16,Car - Alto XR,Investment,Rs,2625000.00,9408.60,,1
+367,2026-06-16,"Gifts, Muna, Shazi, Atif",Expense,Rs,75000.00,268.80,,1
+366,2026-06-16,Travel - Petrol,Expense,Rs,75000.00,268.80,,1
+365,2026-06-15,Rent - Ground Floor,Rent,Rs,33275.00,119.30,,1
+364,2026-06-15,Groceries,Expense,Rs,50000.00,179.20,,2
+363,2026-06-14,Dinner with Aslam Market Masjid Friends,Expense,Rs,27000.00,96.80,,1
+362,2026-06-12,Cars - Income ,Income,Rs,57500.00,206.10,,1
+361,2026-06-11,Zakat - Farooq Masjid,Zakat,Rs,15000.00,53.80,,1
+360,2026-06-11,Car - Honda BRV,Investment,Rs,4200000.00,15053.80,,1
+359,2026-06-11,Farooq Masjid,Expense,Rs,35000.00,125.40,,1
+358,2026-06-10,Namaz Rugs,Expense,Rs,14250.00,51.10,,15
+357,2026-06-10,Attock Shafqat,Expense,Rs,10000.00,35.80,,1
+356,2026-06-06,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,18.00,Loan Returned,1
+355,2026-06-06,Banth - Zakat,Zakat,Rs,5000.00,17.90,,1
+354,2026-06-06,Waseem Kids,Expense,Rs,15000.00,53.80,,3
+353,2026-06-06,Samsang Mobile A17,Expense,Rs,61000.00,218.60,,1
+352,2026-06-06,Nadeem Kids,Expense,Rs,15000.00,53.80,,3
+351,2026-06-06,Mateen Bi-Cycle,Expense,Rs,16000.00,57.30,,1
+350,2026-06-06,Kakri,Expense,Rs,20000.00,71.70,,4
+349,2026-06-05,Rent - Bharia Apt,Rent,Rs,29620.00,106.20,,1
+348,2026-06-05,Cars - Income ,Income,Rs,57500.00,206.10,,1
+347,2026-06-05,Masjid Aslam Market,Charity,Rs,4000.00,14.30,,1
+346,2026-06-04,Masjid Aslam Market,Charity,Rs,5000.00,17.90,,1
+345,2026-06-02,"Zazam Glasses, bottles, boxes",Expense,Rs,15000.00,53.80,,5
+344,2026-06-02,Groceries,Expense,Rs,70000.00,250.90,,1
+343,2026-06-01,UBL Savings Profit Tax,Tax,Rs,11006.00,39.40,20.00%,1
+342,2026-06-01,UBL Savings Profit,Income,Rs,55031.00,197.20,14.67%,1
+341,2026-06-01,Mateen Expenses,Child Support,Rs,20000.00,71.70,,1
+340,2026-05-29,Cars - Income ,Income,Rs,52642.00,186.70,,1
+339,2026-05-24,Cars - Income ,Income,Rs,61500.00,218.10,,1
+338,2026-05-23,Banth - Zakat,Zakat,Rs,35000.00,124.10,,1
+337,2026-05-20,Restaurant Profit,Income,Rs,13500.00,47.90,,1
+336,2026-05-18,Zakat - Ghaffar,Zakat,Rs,25000.00,88.70,,1
+335,2026-05-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+334,2026-05-16,Cars - Income ,Income,Rs,48975.00,173.70,,1
+333,2026-05-15,Qurbani - Ghaffar,Charity,Rs,25000.00,88.70,"35 Packets, 1000 Cash, 1000 Ration",1
+332,2026-05-12,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+331,2026-05-08,Cars - Income ,Income,Rs,59837.00,212.20,,1
+330,2026-05-08,Mateen Birthday,Expense,Rs,35000.00,124.10,,1
+329,2026-05-08,Qurbani - Banth,Charity,Rs,40000.00,141.80,,1
+328,2026-05-06,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,18.00,Loan Returned,1
+327,2026-05-05,UBL Savings Profit Tax,Tax,Rs,9071.00,32.20,20.00%,1
+326,2026-05-05,Rent - Ground Floor,Rent,Rs,33275.00,118.00,,1
+325,2026-05-05,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+324,2026-05-05,UBL Savings Profit,Income,Rs,45355.00,160.80,15.55%,1
+323,2026-05-05,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+322,2026-05-04,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+321,2026-05-03,Qurbani - Wajid,Charity,Rs,77000.00,273.00,,1
+320,2026-05-02,Qurbani - Hafiz Naeem,Charity,Rs,40000.00,141.80,,1
+319,2026-05-02,Qurbani - Farooq Jang,Charity,Rs,50000.00,177.30,Loan Returned,1
+318,2026-05-01,Cars - Income ,Income,Rs,56000.00,198.60,,1
+317,2026-05-01,Qurbani - Zaheer,Charity,Rs,40000.00,141.80,,1
+316,2026-04-20,Aslam Market - Expenses,Expense,Rs,45000.00,159.60,,3
+315,2026-04-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+314,2026-04-17,Cars - Income ,Income,Rs,40200.00,142.60,,1
+313,2026-04-16,Rent - Ground Floor,Rent,Rs,33275.00,118.00,,1
+312,2026-04-12,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+311,2026-04-11,Maryam Pharmacy,Expense,Rs,6500.00,23.00,,1
+310,2026-04-10,Cars - Income ,Income,Rs,39790.00,141.10,,1
+309,2026-04-10,Zaheer,Expense,Rs,10000.00,35.50,,1
+308,2026-04-10,"Plumber, Sink,Toilet Tank, Pipe",Expense,Rs,3000.00,10.60,,1
+307,2026-04-09,Mali Plants,Zakat,Rs,5000.00,17.70,,1
+306,2026-04-09,Kabab Qalandarabad,Expense,Rs,5000.00,17.70,,1
+305,2026-04-09,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+304,2026-04-08,Tahzeeb Bakery,Expense,Rs,3900.00,13.80,,1
+303,2026-04-08,Attia Blood test at IDC,Expense,Rs,20850.00,73.90,,1
+302,2026-04-08,Asian Mall,Expense,Rs,10161.00,36.00,,1
+301,2026-04-07,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,17.70,,1
+300,2026-04-07,Janan Resturant,Expense,Rs,5700.00,20.20,,1
+299,2026-04-06,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,18.00,Loan Returned,1
+298,2026-04-05,Rent - Bharia Apt,Rent,Rs,29620.00,105.00,,1
+297,2026-04-05,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+296,2026-04-04,UBL Savings Profit Tax,Tax,Rs,9743.00,34.50,20.00%,1
+295,2026-04-04,UBL Savings Profit,Income,Rs,48710.00,172.70,16.70%,1
+294,2026-04-04,Restaurant Profit,Income,Rs,13500.00,47.90,,1
+293,2026-04-04,Cars - Income ,Income,Rs,24960.00,88.50,,1
+292,2026-04-04,Bismillah Resturant,Expense,Rs,5700.00,20.20,,1
+291,2026-04-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+290,2026-04-02,Car-Toyota Yaris - ATG-625,Investment,Rs,15000.00,53.20,,1
+289,2026-04-01,Zaheer,Expense,Rs,20000.00,70.90,,2
+288,2026-04-01,Samsang Mobile A15,Expense,Rs,29805.00,105.70,,1
+287,2026-04-01,Car - Alto Tyres,Expense,Rs,38000.00,134.80,,1
+286,2026-03-31,Zakat - Ghaffar,Zakat,Rs,30000.00,106.40,,1
+285,2026-03-27,Cars - Income ,Income,Rs,0.00,0.00,,0
+284,2026-03-23,Plants Mali,Expense,Rs,5000.00,17.70,,1
+283,2026-03-20,Cars - Income ,Income,Rs,30025.00,106.50,,1
+282,2026-03-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+281,2026-03-13,Rent - Ground Floor,Rent,Rs,0.00,0.00,,0
+280,2026-03-13,Cars - Income ,Income,Rs,30315.00,107.50,,1
+279,2026-03-12,Zakat - Ghaffar,Zakat,Rs,50000.00,177.30,,1
+278,2026-03-12,Farooq Masjid,Zakat,Rs,35000.00,124.10,,1
+277,2026-03-12,Banth - Zakat,Zakat,Rs,50000.00,177.30,,1
+276,2026-03-12,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+275,2026-03-12,"EID - Masjid Saffiullah, Khalid",Charity,Rs,10000.00,35.50,,2
+274,2026-03-09,Zaheer,Zakat,Rs,60000.00,212.80,,2
+273,2026-03-09,Mateen Eid,Expense,Rs,15000.00,53.20,,1
+272,2026-03-08,Wajid Ali Shah,Loan Given,Rs,300000.00,1063.80,,1
+271,2026-03-07,Zakat - Khala,Zakat,Rs,10000.00,35.50,,1
+270,2026-03-06,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,18.00,Loan Returned,1
+269,2026-03-06,Zakat - Hafiz Naeem,Zakat,Rs,5000.00,17.70,,1
+268,2026-03-06,Restaurant Profit,Income,Rs,0.00,0.00,,0
+267,2026-03-06,Cars - Income ,Income,Rs,29805.00,105.70,,1
+266,2026-03-05,UBL Savings Profit Tax,Tax,Rs,5143.00,18.20,20.73%,1
+265,2026-03-05,Rent - Bharia Apt,Rent,Rs,29620.00,105.00,,1
+264,2026-03-05,UBL Savings Profit,Income,Rs,24806.00,88.00,8.50%,1
+263,2026-03-05,USA-Toyota Camry 2020 Car,Expense,Rs,8000000.00,400.00,,1
+262,2026-03-05,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+261,2026-03-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+260,2026-02-27,Ghaffar - Ambulance,Zakat,Rs,2743700.00,9729.40,,1
+259,2026-02-27,Cars - Income ,Income,Rs,28040.00,99.40,,1
+258,2026-02-25,Asif Advocate,Case Mateen,Rs,15000.00,53.20,,1
+257,2026-02-25,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+256,2026-02-23,USA-Toyota Camry 2020 Car,Expense,Rs,705000.00,2500.00,,1
+255,2026-02-21,Gaza Food,Zakat,Rs,19740.00,70.00,,1
+254,2026-02-20,Zakat - Ghaffar,Zakat,Rs,70000.00,248.20,"35 Packets, 1000 Cash, 1000 Ration",1
+253,2026-02-20,Cars - Income ,Income,Rs,26860.00,95.20,,1
+252,2026-02-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+251,2026-02-17,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+250,2026-02-16,Farooq Masjid,Zakat,Rs,50000.00,177.30,Loan Returned,1
+249,2026-02-16,Restaurant Profit,Income,Rs,13500.00,47.90,1485000.00%,1
+248,2026-02-16,Restaurant Profit,Income,Rs,13500.00,47.90,,1
+247,2026-02-15,Wajid Ali Shah,Zakat,Rs,50000.00,177.30,,1
+246,2026-02-15,USA-Toyota Camry 2020 Car,Expense,Rs,2679000.00,9500.00,,1
+245,2026-02-14,Masjid Solar,Charity,Rs,15000.00,53.20,,1
+244,2026-02-13,Zaheer,Zakat,Rs,62000.00,219.90,,1
+243,2026-02-13,Rent - Ground Floor,Rent,Rs,33275.00,118.00,,1
+242,2026-02-13,Cars - Income ,Income,Rs,34970.00,124.00,,1
+241,2026-02-08,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+240,2026-02-06,Cars - Income ,Income,Rs,36005.00,127.70,,1
+239,2026-02-05,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+238,2026-02-04,UBL Savings Profit Tax,Tax,Rs,5572.00,19.80,20.00%,1
+237,2026-02-04,UBL Savings Profit,Income,Rs,27858.00,98.80,9.55%,1
+236,2026-02-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+235,2026-02-03,Case,Case Mateen,Rs,5000.00,17.70,,1
+234,2026-02-03,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+233,2026-01-30,Cars - Income ,Income,Rs,90765.00,321.90,,1
+232,2026-01-27,Turkish Airline,Expense,Rs,421872.00,1496.00,,2
+231,2026-01-26,Cars - Income ,Investment,Rs,2829500.00,10033.70,"70,000 Bal was used as Zakat",1
+230,2026-01-25,Zakat - Ghaffar,Zakat,Rs,160000.00,567.40,"75 Packets, 1000 Cash, 1000 Ration",1
+229,2026-01-25,Zakat - Ghaffar,Zakat,Rs,10000.00,35.50,,1
+228,2026-01-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+227,2026-01-17,Farooq Masjid,Loan Returned,Rs,200000.00,709.20,,2
+226,2026-01-13,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+225,2026-01-12,Zaheer,Zakat,Rs,10000.00,35.50,,1
+224,2026-01-12,Rent - Ground Floor,Rent,Rs,19025.00,67.50,,1
+223,2026-01-12,Raza Ali,Investment,Rs,500000.00,1773.00,,1
+222,2026-01-09,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+221,2026-01-06,Zakat - Hafiz Naeem,Expense,Rs,5000.00,18.00,Loan Returned to Zaheer,1
+220,2026-01-06,Zakat - Ghaffar,Zakat,Rs,100000.00,354.60,"50 Packets, 1000 Cash, 1000 Ration",1
+219,2026-01-06,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+218,2026-01-05,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+217,2026-01-04,UBL Savings Profit Tax,Tax,Rs,6016.00,21.30,20.00%,1
+216,2026-01-04,UBL Savings Profit,Income,Rs,30080.00,106.70,10.31%,1
+215,2026-01-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+214,2026-01-02,Zaheer - Girl Marriage,Zakat,Rs,25000.00,88.70,,1
+213,2025-12-29,Zakat - Jakets ,Zakat,Rs,25000.00,88.70,,1
+212,2025-12-23,Restaurant Profit,Income,Rs,13500.00,47.90,,1
+211,2025-12-22,Zakat - Ghaffar,Zakat,Rs,30000.00,106.40,,1
+210,2025-12-22,Zakat - Ghaffar,Zakat,Rs,10000.00,35.50,,1
+209,2025-12-22,Zaheer,Zakat,Rs,5000.00,17.70,,1
+208,2025-12-15,Talha/Zaheer Girls Wedding,Zakat,Rs,40000.00,141.80,,1
+207,2025-12-10,Zaheer,Zakat,Rs,10000.00,35.50,,1
+206,2025-12-10,Zaheer,Expense,Rs,15000.00,53.20,,1
+205,2025-12-10,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+204,2025-12-08,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+203,2025-12-06,Rent - Ground Floor,Rent,Rs,0.00,0.00,,0
+202,2025-12-05,UBL Savings Profit Tax,Tax,Rs,6604.00,23.40,20.00%,1
+201,2025-12-05,UBL Savings Profit,Income,Rs,33024.00,117.10,11.32%,1
+200,2025-12-05,Rice Investment,Income,Rs,0.00,0.00,10.91%,0
+199,2025-12-05,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+198,2025-12-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+197,2025-12-01,EFU Life Yearly Installment,Investment,Rs,300000.00,1063.80,,1
+196,2025-11-29,Restaurant Profit,Income,Rs,27000.00,95.70,,2
+195,2025-11-20,Banth - Zakat,Zakat,Rs,40000.00,141.80,,1
+194,2025-11-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+193,2025-11-15,Zaheer,Expense,Rs,10000.00,35.50,,1
+192,2025-11-14,Rent - Ground Floor,Rent,Rs,0.00,0.00,,0
+191,2025-11-13,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+190,2025-11-11,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+189,2025-11-10,Hajj 2026,Expense,Rs,1700000.00,6028.40,,2
+188,2025-11-08,Wajid Ali Shah,Zakat,Rs,50000.00,177.30,,1
+187,2025-11-05,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+186,2025-11-04,UBL Funds,Investment,Rs,2669437.00,9466.10,,1
+185,2025-11-04,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+184,2025-11-04,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+183,2025-11-03,UBL Savings Profit Tax,Tax,Rs,7632.00,27.10,20.00%,1
+182,2025-11-03,UBL Savings Profit,Income,Rs,38158.00,135.30,9.74%,1
+181,2025-10-30,Rice Investment,Income,Rs,300000.00,1063.80,10.91%,1
+180,2025-10-29,Zakat - Zaheer,Zakat,Rs,15000.00,53.20,,1
+179,2025-10-29,Rent - Ground Floor,Rent,Rs,60500.00,214.50,,2
+178,2025-10-24,Mateen Doc Fees,Expense,Rs,20000.00,70.90,,1
+177,2025-10-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+176,2025-10-18,National Savings Profit,Income,Rs,87000.00,308.50,13.92%,1
+175,2025-10-11,Mateen Expenses,Child Support,Rs,20000.00,70.90,,1
+174,2025-10-07,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+173,2025-10-07,Talha Junaid,Loan Returned,Rs,700000.00,2482.30,,1
+172,2025-10-05,Restaurant Profit,Income,Rs,0.00,0.00,,0
+171,2025-10-05,Masjid Aslam Market,Charity,Rs,4000.00,14.20,,1
+170,2025-10-05,Masjid Aslam Market,Charity,Rs,11000.00,39.00,,1
+169,2025-10-04,UBL Savings Profit Tax,Tax,Rs,6238.00,22.10,20.00%,1
+168,2025-10-04,UBL Savings Profit,Income,Rs,31191.00,110.60,9.60%,1
+167,2025-09-24,Zakat - Sultan Bhao,Zakat,Rs,35000.00,124.10,,1
+166,2025-09-21,Mateen Expenses,Child Support,Rs,0.00,0.00,,0
+165,2025-09-19,Zaheer,Expense,Rs,20000.00,70.90,,1
+164,2025-09-18,National Savings Profit,Income,Rs,87000.00,308.50,,1
+163,2025-09-15,Wajid Ali Shah,Zakat,Rs,50000.00,177.30,,1
+162,2025-09-15,Rent - Ground Floor,Rent,Rs,0.00,0.00,,0
+161,2025-09-14,Rice Investment,Income,Rs,300000.00,1063.80,,1
+160,2025-09-14,Amir NC Daughter Marriage,Expense,$,56400.00,200.00,,1
+159,2025-09-12,Restaurant Profit,Income,Rs,13500.00,47.90,,1
+158,2025-09-11,Rent - Bharia Apt,Rent,Rs,26600.00,94.30,,1
+157,2025-09-10,Zaheer,Expense,Rs,10000.00,35.50,,1
+156,2025-09-09,Muneeb Pak Tax,Expense,Rs,8000.00,28.40,,1
+155,2025-09-07,Mateen Expenses,Child Support,Rs,40000.00,141.80,,2
+154,2025-09-06,Masjid Aslam Market,Charity,Rs,5000.00,17.70,,1
+153,2025-09-04,Wajid Ali Shah,Zakat,Rs,50000.00,177.30,,1
+152,2025-09-02,Masjid Aslam Market,Charity,Rs,9000.00,31.90,,1
+151,2025-09-01,UBL Savings Profit Tax,Tax,Rs,6712.00,23.80,20.00%,1
+150,2025-09-01,UBL Savings Profit,Income,Rs,33560.00,119.00,10.88%,1
+149,2025-08-21,Restaurant Profit,Income,Rs,13500.00,47.40,,1
+148,2025-08-18,National Savings Profit,Income,Rs,87000.00,305.30,,1
+147,2025-08-17,Wajid Ali Shah,Zakat,Rs,50000.00,175.40,,1
+146,2025-08-16,Shafqat NC Son Marriage,Expense,$,85500.00,300.00,,1
+145,2025-08-15,Hajj 2026,Expense,Rs,1000000.00,3508.80,,2
+144,2025-08-12,Rice Investment,Income,Rs,300000.00,1052.60,,1
+143,2025-08-09,Rent - Bharia Apt,Rent,Rs,26600.00,93.30,,1
+142,2025-08-07,Rent - Ground Floor,Rent,Rs,30250.00,106.10,,1
+141,2025-08-07,Masjid Aslam Market,Charity,Rs,10000.00,35.10,,1
+140,2025-08-05,Zaheer,Expense,Rs,10000.00,35.10,,1
+139,2025-08-01,UBL Savings Profit Tax,Tax,Rs,6917.00,24.30,20.00%,1
+138,2025-08-01,UBL Savings Profit,Income,Rs,34587.00,121.40,11.22%,1
+137,2025-07-28,Ashraf NC Pak,Expense,Rs,10000.00,34.80,,1
+136,2025-07-27,Wajid Ali Shah,Zakat,Rs,50000.00,174.20,,1
+135,2025-07-19,Rent - Ground Floor,Rent,Rs,30250.00,105.40,,1
+134,2025-07-18,Restaurant Profit,Income,Rs,27000.00,94.10,,1
+133,2025-07-18,National Savings Profit,Income,Rs,87000.00,303.10,,1
+132,2025-07-15,Rice Investment,Income,Rs,300000.00,1045.30,,1
+131,2025-07-11,Banth - Zakat,Zakat,Rs,35000.00,122.00,,1
+130,2025-07-07,Zaheer,Expense,Rs,10000.00,34.80,,1
+129,2025-07-07,Mateen Expenses,Child Support,Rs,20000.00,69.70,,1
+128,2025-07-05,Rent - Bharia Apt,Rent,Rs,26620.00,92.80,,1
+127,2025-07-05,Yunus - Goats,Loan Given,Rs,50000.00,174.20,,1
+126,2025-07-04,Masjid TMC- Friday,Expense,$,5740.00,20.00,,1
+125,2025-07-03,UBL Savings Profit Tax,Tax,Rs,5963.00,20.80,,1
+124,2025-07-03,UBL Savings Profit,Income,Rs,29814.00,103.90,,1
+123,2025-07-03,Masjid Aslam Market,Charity,Rs,4000.00,13.90,,1
+122,2025-07-01,Saeed Shop,Investment,Rs,50000.00,174.20,,1
+121,2025-06-25,Zakat - Zaheer,Zakat,Rs,10000.00,34.80,,1
+120,2025-06-25,Asif Advocate,Case Mateen,Rs,20000.00,69.70,,1
+119,2025-06-24,Loan - Zaheer,Loan Given,Rs,30000.00,104.50,,1
+118,2025-06-18,National Savings Profit,Income,Rs,87000.00,303.10,,1
+117,2025-06-16,Rent - Ground Floor,Rent,Rs,30250.00,105.40,,1
+116,2025-06-16,Rent - Bharia Apt,Rent,Rs,26620.00,92.80,,1
+115,2025-06-14,Mateen Expenses,Child Support,Rs,20000.00,69.70,,1
+114,2025-06-12,Gudoo Shakeel Shop,Investment,Rs,100000.00,348.40,,1
+113,2025-06-07,Raza Ali,Investment,Rs,500000.00,1742.20,,1
+112,2025-06-06,Raza Ali,Investment,Rs,500000.00,1742.20,,1
+111,2025-06-05,Qurbani - Hafiz Naeem,Charity,Rs,7200.00,25.10,,1
+110,2025-06-05,Masjid Aslam Market,Charity,Rs,50000.00,174.20,,1
+109,2025-06-04,Farooq Masjid,Zakat,Rs,10000.00,34.80,,1
+108,2025-06-04,UBL Savings Profit Tax,Tax,Rs,6990.00,24.40,,1
+107,2025-06-04,UBL Savings Profit,Income,Rs,46605.00,162.40,,1
+106,2025-05-30,Qurbani - Goat,Charity,Rs,47000.00,164.90,,1
+105,2025-05-30,Qurbani - Cow,Charity,Rs,30000.00,105.30,,1
+104,2025-05-29,Qurbani - Farooq Jang,Charity,Rs,30000.00,105.30,,1
+103,2025-05-29,Qurbani - Zaheer,Charity,Rs,30000.00,105.30,,1
+102,2025-05-29,Qurbani - Banth,Charity,Rs,30000.00,105.30,,1
+101,2025-05-28,Farooq Masjid,Zakat,Rs,30000.00,105.30,,1
+100,2025-05-20,Restaurant Profit,Income,Rs,13500.00,47.40,,1
+99,2025-05-20,Mateen Expenses,Child Support,Rs,20000.00,70.20,,1
+98,2025-05-18,Zakat - Ghaffar Girl Marriage,Zakat,Rs,35000.00,122.80,,1
+97,2025-05-18,National Savings Profit,Income,Rs,87000.00,305.30,,1
+96,2025-05-15,Rent - Ground Floor,Rent,Rs,30250.00,106.10,,1
+95,2025-05-15,Loan - Hafiz Naeem,Loan Given,Rs,45000.00,157.90,,1
+94,2025-05-15,Saeed Shop,Investment,Rs,50000.00,175.40,,1
+93,2025-05-15,Masjid Aslam Market,Expense,Rs,4000.00,14.00,,2
+92,2025-05-13,Car-Toyota Yaris Comission,Investment,Rs,11000.00,38.60,,1
+91,2025-05-13,Car-Toyota Yaris  Name Change,Investment,Rs,32000.00,112.30,,1
+90,2025-05-13,Qurbani - Hafiz Naeem,Charity,Rs,30000.00,105.30,,1
+89,2025-05-13,Masjid Aslam Market,Charity,Rs,6000.00,21.10,,1
+88,2025-05-13,Masjid Aslam Market,Charity,Rs,25000.00,87.70,,1
+87,2025-05-12,Car-Toyota Yaris Tracker,Investment,Rs,110000.00,386.00,,1
+86,2025-05-12,Car-Toyota Yaris - ATG-625,Investment,Rs,3930000.00,13789.50,,1
+85,2025-05-08,Zakat - Hafiz Naeem,Zakat,Rs,25000.00,87.70,,1
+84,2025-05-05,UBL Savings Profit Tax,Tax,Rs,10666.00,37.40,,1
+83,2025-05-05,Rent - Bharia Apt,Rent,Rs,53240.00,186.80,,1
+82,2025-05-05,UBL Savings Profit,Income,Rs,71105.00,249.50,,1
+81,2025-05-05,Masjid Aslam Market,Expense,Rs,5000.00,18.00,,1
+80,2025-04-29,Saeed Shop,Investment,Rs,50000.00,179.90,,1
+79,2025-04-28,Asif Advocate,Case Mateen,Rs,25000.00,89.90,,1
+78,2025-04-28,Mateen Expenses,Child Support,Rs,20000.00,71.90,,1
+77,2025-04-27,Zakat - Zaheer - Water connection,Zakat,Rs,13000.00,46.80,,1
+76,2025-04-21,Restaurant Profit,Income,Rs,13500.00,48.60,,1
+75,2025-04-21,Masjid Aslam Market,Expense,Rs,4000.00,14.40,,2
+74,2025-04-18,National Savings Profit,Income,Rs,87000.00,312.90,,1
+73,2025-04-17,Zakat - Hafiz Naeem,Zakat,Rs,25000.00,89.90,,1
+72,2025-04-12,Rent - Ground Floor,Rent,Rs,30250.00,108.80,,1
+71,2025-04-05,UBL Savings Profit Tax,Tax,Rs,7753.00,27.90,,1
+70,2025-04-05,UBL Savings Profit,Income,Rs,51686.00,185.90,,1
+69,2025-04-02,Masjid Aslam Market,Charity,Rs,5000.00,18.00,,1
+68,2025-03-25,Farooq Masjid,Zakat,Rs,30000.00,107.90,,1
+67,2025-03-25,Banth - Zakat,Zakat,Rs,35000.00,125.90,,1
+66,2025-03-25,Zaheer Shop,Expense,Rs,12000.00,43.20,,1
+65,2025-03-25,Masjid As-Sahabah Archdale,Charity,$,278000.00,1000.00,,1
+64,2025-03-23,Zakat - Zaheer Ration,Zakat,Rs,18000.00,64.70,,1
+63,2025-03-23,Banth - Zakat - Najiba,Zakat,Rs,30000.00,107.90,,1
+62,2025-03-21,Rent - Bharia Apt,Rent,Rs,26620.00,95.80,,1
+61,2025-03-19,Zakat - Zaheer Ration,Zakat,Rs,30000.00,107.90,,1
+60,2025-03-18,Rice Investment,Income,Rs,300000.00,1079.10,,1
+59,2025-03-18,National Savings Profit,Income,Rs,87000.00,312.90,,1
+58,2025-03-17,Zakat - Zaheer Ration,Zakat,Rs,30000.00,107.90,,1
+57,2025-03-17,Zakat - Hafiz Naeem,Charity,Rs,5000.00,18.00,,1
+56,2025-03-14,Masjid TMC- Friday,Expense,$,5560.00,20.00,,1
+55,2025-03-12,Zakat - Zaheer Ration,Zakat,Rs,30000.00,107.90,,1
+54,2025-03-10,Zakat - Zaheer Ration,Zakat,Rs,25000.00,89.90,,1
+53,2025-03-10,Wajid Ali Shah,Zakat,Rs,50000.00,179.90,,1
+52,2025-03-09,Zakat - Zaheer Ration,Zakat,Rs,25000.00,89.90,,1
+51,2025-03-08,Banth - Zakat,Zakat,Rs,35000.00,125.90,,7
+50,2025-03-07,Zakat - Zaheer Ration,Zakat,Rs,47000.00,169.10,,1
+49,2025-03-06,UBL Savings Profit Tax,Tax,Rs,6246.00,22.50,,1
+48,2025-03-06,UBL Savings Profit,Income,Rs,41640.00,149.80,,1
+47,2025-03-02,Zakat - Zaheer,Zakat,Rs,25000.00,89.90,,1
+46,2025-03-02,UBL Savings,Zakat,Rs,129000.00,464.00,,1
+45,2025-03-02,Farooq Masjid,Zakat,Rs,25000.00,89.90,,1
+44,2025-03-02,Masjid Aslam Market,Charity,Rs,5000.00,18.00,,1
+43,2025-03-01,Rent - Ground Floor,Rent,Rs,21250.00,76.40,,1
+42,2025-02-28,Masjid TMC- Friday,Expense,$,5560.00,20.00,,1
+41,2025-02-27,Rent - First Floor,Rent,Rs,142000.00,510.80,,1
+40,2025-02-22,Banth - Zakat,Zakat,Rs,25000.00,89.90,,5
+39,2025-02-22,Rice Investment,Income,Rs,300000.00,1079.10,,1
+38,2025-02-21,Masjid TMC- Friday,Expense,$,5560.00,20.00,,1
+37,2025-02-18,National Savings Profit,Income,Rs,87000.00,312.90,,1
+36,2025-02-18,Zaheer Shop,Expense,Rs,20000.00,71.90,,1
+35,2025-02-17,Zaheer Honey,Expense,Rs,13000.00,46.80,,2
+34,2025-02-14,Rent - Bharia Apt,Rent,Rs,48400.00,174.10,,2
+33,2025-02-14,Masjid TMC- Friday,Expense,$,5560.00,20.00,,1
+32,2025-02-13,Rent - Ground Floor,Rent,Rs,21250.00,76.40,,1
+31,2025-02-13,Mateen Expenses,Child Support,Rs,80000.00,287.80,,4
+30,2025-02-10,UBL Savings Profit Tax,Tax,Rs,10563.00,38.00,,1
+29,2025-02-10,UBL Savings Profit,Income,Rs,70421.00,253.30,,1
+28,2025-02-07,Restaurant Profit,Income,Rs,12000.00,43.20,,1
+27,2025-02-07,Masjid TMC- Friday,Charity,$,5560.00,20.00,,1
+26,2025-02-05,Masjid Aslam Market,Expense,Rs,5000.00,18.00,,1
+25,2025-02-05,Masjid As-Sahabah Archdale,Charity,$,834000.00,3000.00,,1
+24,2025-02-03,Farooq Masjid,Zakat,Rs,35000.00,125.90,,1
+23,2025-02-03,Zaheer - Case,Expense,Rs,10000.00,36.00,,1
+22,2025-01-31,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+21,2025-01-31,Masjid TMC- Friday,Charity,$,11120.00,40.00,,4
+20,2025-01-30,Zakat - Amir Ghulam,Zakat,Rs,25000.00,89.90,,1
+19,2025-01-30,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+18,2025-01-23,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+17,2025-01-21,Zaheer,Zakat,Rs,5000.00,18.00,,1
+16,2025-01-21,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+15,2025-01-21,Zaheer - Case,Expense,Rs,5000.00,18.00,,1
+14,2025-01-20,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+13,2025-01-19,National Savings Profit,Income,Rs,87000.00,312.90,,1
+12,2025-01-18,Raza Ali,Investment,Rs,500000.00,1798.60,,1
+11,2025-01-16,Rice Investment,Income,Rs,300000.00,1079.10,,1
+10,2025-01-12,Zakat - Zaheer Room,Zakat,Rs,35000.00,125.90,,1
+9,2025-01-11,Rent - Ground Floor,Rent,Rs,30250.00,108.80,,1
+8,2025-01-10,Rent - Bharia Apt,Rent,Rs,24200.00,87.10,,1
+7,2025-01-10,Restaurant Profit,Income,Rs,12000.00,43.20,,1
+6,2025-01-06,Abdul Rehman Shaddi,Expense,$,55600.00,200.00,,1
+5,2025-01-05,Zakat - Zaheer Ration,Zakat,Rs,10000.00,36.00,,2
+4,2025-01-05,Zakat - Blankets,Zakat,Rs,12000.00,43.20,,2
+3,2025-01-05,Zaheer,Loan Given,Rs,25000.00,89.90,,1
+2,2025-01-05,Mateen Expenses,Child Support,Rs,10000.00,36.00,,1
+1,2025-01-04,UBL Savings Profit,Income,Rs,62750.00,225.70,,1
